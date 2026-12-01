@@ -1,4 +1,4 @@
-# Interactive Agents
+# When we don't see the same picture.
 
 Training a vision-language **speaker** to describe images so that a **listener with impaired vision** can still identify them.
 
